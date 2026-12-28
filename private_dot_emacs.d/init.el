@@ -21,9 +21,7 @@
 (load-theme 'zenburn t)
 
 ;; General defaults.
-(setq inhibit-startup-screen t
-      initial-scratch-message nil
-      use-short-answers t
+(setq use-short-answers t
       ring-bell-function 'ignore
       create-lockfiles nil
       make-backup-files nil

@@ -13,6 +13,13 @@
         ("melpa"  . "https://melpa.org/packages/")))
 (package-initialize)
 
+;; Install and load the Zenburn theme.
+(unless (package-installed-p 'zenburn-theme)
+  (unless package-archive-contents
+    (package-refresh-contents))
+  (package-install 'zenburn-theme))
+(load-theme 'zenburn t)
+
 ;; General defaults.
 (setq inhibit-startup-screen t
       initial-scratch-message nil

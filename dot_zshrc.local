@@ -1,0 +1,4 @@
+# emacs
+export path=(~/.config/emacs/bin $path)
+
+

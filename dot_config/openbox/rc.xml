@@ -364,6 +364,22 @@
       <action name="Resize"/>
     </mousebind> 
 
+    <mousebind button="Mod4-Left" action="Press">
+      <action name="Focus"/>
+      <action name="Raise"/>
+    </mousebind>
+    <mousebind button="Mod4-Left" action="Drag">
+      <action name="Move"/>
+    </mousebind>
+
+    <mousebind button="Mod4-Right" action="Press">
+      <action name="Focus"/>
+      <action name="Raise"/>
+    </mousebind>
+    <mousebind button="Mod4-Right" action="Drag">
+      <action name="Resize"/>
+    </mousebind>
+
     <mousebind button="A-Middle" action="Press">
       <action name="Lower"/>
       <action name="FocusToBottom"/>
@@ -493,6 +509,20 @@
     <mousebind button="Right" action="Press">
       <action name="Focus"/>
       <action name="Raise"/>
+    </mousebind>
+    <mousebind button="Mod4-Left" action="Press">
+      <action name="Focus"/>
+      <action name="Raise"/>
+    </mousebind>
+    <mousebind button="Mod4-Left" action="Drag">
+      <action name="Move"/>
+    </mousebind>
+    <mousebind button="Mod4-Right" action="Press">
+      <action name="Focus"/>
+      <action name="Raise"/>
+    </mousebind>
+    <mousebind button="Mod4-Right" action="Drag">
+      <action name="Resize"/>
     </mousebind>
   </context>
 
